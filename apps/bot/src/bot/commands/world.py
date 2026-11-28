@@ -23,8 +23,8 @@ class World(commands.Cog):
         clock_data = world_clocks["data"]
 
         world_name = "MasRalai_2.0"
-        overworld_age = int(clock_data["minecraft:overworld"]["total_ticks"]) // 24000
-        end_age = int(clock_data["minecraft:the_end"]["total_ticks"]) // 24000
+        overworld_age = int(clock_data["minecraft:overworld"]["total_ticks"]) // 72000
+        end_age = int(clock_data["minecraft:the_end"]["total_ticks"]) // 72000
         raining = bool(weather_data["raining"])
         thundering = bool(weather_data["thundering"])
         clear_time = int(weather_data["clear_weather_time"])
@@ -46,8 +46,8 @@ class World(commands.Cog):
         embed.add_field(
             name="World Age",
             value=(
-                f"> Overworld: `{overworld_age} days`\n"
-                f"> The End: `{end_age} days`"
+                f"> Overworld: `{overworld_age} hours`\n"
+                f"> The End: `{end_age} hours`"
             ),
             inline=False
         )
